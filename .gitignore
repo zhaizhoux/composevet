@@ -1,0 +1,8 @@
+/composevet
+*.exe
+*.test
+*.out
+coverage.txt
+report.html
+*.sarif
+.DS_Store
